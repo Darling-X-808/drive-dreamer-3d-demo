@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DriveDreamer - 3D汽车智能设计展示</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 3D画布容器 -->
+    <div id="canvas-container"></div>
+    
+    <!-- 控制面板 -->
+    <div class="control-panel">
+        <h2>🚗 DriveDreamer 交互控制</h2>
+        
+        <div class="button-group">
+            <button id="segmentation-btn" class="btn btn-primary">
+                🔍 语义分割显示
+            </button>
+            <button id="reset-btn" class="btn btn-secondary">
+                🔄 重置视角
+            </button>
+            <button id="animation-btn" class="btn btn-tertiary">
+                ⚡ 旋转动画
+            </button>
+        </div>
+        
+        <div class="info-section">
+            <h3>操作指南</h3>
+            <ul>
+                <li>🖱️ <strong>左键拖拽</strong>: 旋转模型</li>
+                <li>🖱️ <strong>右键拖拽</strong>: 平移视角</li>
+                <li>🖱️ <strong>滚轮滑动</strong>: 缩放模型</li>
+                <li>💡 <strong>语义分割</strong>: 高亮不同部件</li>
+            </ul>
+        </div>
+        
+        <div class="model-info">
+            <h3>模型信息</h3>
+            <p><strong>名称</strong>: 未来派电动SUV概念车</p>
+            <p><strong>格式</strong>: GLB (Web优化)</p>
+            <p><strong>多边形</strong>: <span id="poly-count">加载中...</span></p>
+        </div>
+    </div>
+    
+    <!-- 加载提示 -->
+    <div id="loading-screen" class="loading">
+        <div class="spinner"></div>
+        <p>正在加载3D模型...</p>
+    </div>
+
+    <!-- 引入Three.js及相关组件 -->
+    <script src="js/three.min.js"></script>
+    <script src="js/GLTFLoader.js"></script>
+    <script src="js/OrbitControls.js"></script>
+    
+    <!-- 主逻辑脚本 -->
+    <script src="main.js"></script>
+</body>
+</html>
